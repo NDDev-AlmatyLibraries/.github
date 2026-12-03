@@ -13,9 +13,9 @@ permissions: {}
 
 jobs:
   check:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@ce059f3ab4818c06a3edbfe1082eca7846cf5c17 # v0.6.183
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@062ff19149d1ea18f4ddf8cff282398cce726084 # v0.6.193
     permissions:
       contents: read
     with:
+      mode: public-hosted
       hosted-runner: ubuntu-26.04
-      retain-separate-merge-stops: true
