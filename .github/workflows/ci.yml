@@ -13,7 +13,7 @@ permissions: {}
 
 jobs:
   check:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@f8c04f30d916927b96be04737fae2cf924ec0124 # v0.6.195
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@ea3848324ef742e989c85e48594fe49f6bc3adfb # v0.6.197
     permissions:
       contents: read
     with:
