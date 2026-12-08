@@ -17,7 +17,7 @@ jobs:
       github.event_name != 'workflow_run'
       || (github.event.workflow_run.event == 'push'
       && github.event.workflow_run.head_repository.full_name == github.repository)
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/promote.yml@ea3848324ef742e989c85e48594fe49f6bc3adfb # v0.6.197
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/promote.yml@e101afef71f5b2828202fb7405bae49511c7e85f # v0.7.0
     secrets: inherit # zizmor: ignore[secrets-inherit]
     permissions:
       actions: write
